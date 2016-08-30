@@ -1,1 +1,1 @@
-MyStarcraft 에디터 위키
+# MyStarcraft 에디터 위키
